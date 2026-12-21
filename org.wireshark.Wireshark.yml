@@ -73,8 +73,8 @@ modules:
       - /share
     sources:
       - type: archive
-        url: https://github.com/nghttp2/nghttp2/releases/download/v1.71.0/nghttp2-1.71.0.tar.gz
-        sha256: 0cdd35ecec77919b4b7b245f87fe8d2216e3d62da854eb0838c594ff058042fc
+        url: https://github.com/nghttp2/nghttp2/releases/download/v1.72.0/nghttp2-1.72.0.tar.gz
+        sha256: 443b05d6cae9ffe934257d350c6fb93a68d0a082503f09030a08f4b32d798dcd
         x-checker-data:
           type: anitya
           project-id: 8651
@@ -196,8 +196,8 @@ modules:
       - --disable-rpath
     sources:
       - type: archive
-        url: https://github.com/krb5/krb5/archive/refs/tags/krb5-1.22.4-final.tar.gz
-        sha256: f48b5ca2dd6546c4feded574c960157d044e5f9f2cdddc9e4a773e24764c6c11
+        url: https://github.com/krb5/krb5/archive/refs/tags/krb5-1.22.5-final.tar.gz
+        sha256: cf34b55403bbca867b0813f82c51d0a6f79358ada5462cb7850b51e9d62fd9e1
         x-checker-data:
           type: anitya
           project-id: 13287
@@ -298,8 +298,8 @@ modules:
           ${FLATPAK_DEST}/share/applications/${FLATPAK_ID}.desktop
     sources:
       - type: archive
-        url: https://1.eu.dl.wireshark.org/src/all-versions/wireshark-5.0.0.tar.xz
-        sha256: 59d896be406d75f1d2e43d461f9804ffcba6218242a8a1fd4bb2cfda3f1e2b8a
+        url: https://1.eu.dl.wireshark.org/src/all-versions/wireshark-5.0.1.tar.xz
+        sha256: 5be0b0432a0d9db9a178d71ac3f58b7fc6b53471bfcbdd18be93d4caf79aa251
         x-checker-data:
           type: anitya
           project-id: 5137
